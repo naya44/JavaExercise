@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+<Resource
+name="jdbc/mydb" type="javax.sql.DataSource"
+maxTotal="100" maxIdle="30" maxWaitMillis="10000"
+url="jdbc:mysql://localhost:3306/mydb"
+driverClassName="com.mysql.jdbc.Driver"
+username="root" password="root"/>
+</Context>
